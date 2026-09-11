@@ -1,0 +1,4 @@
+# Welcome to the OpenAPIandSwagger wiki!
+
+I have begun taking a Pluralsight course on automated testing. I forked the instructor's repo ([Automated Testing Strategies for ASP.NET Core](https://github.com/rfalanga/automation-testing-strategies-aspnet)) to my GitHub account. He wrote it two years ago, so he was using .NET 8. I wanted to use .NET 10. However, in the effort to upgrade it to .NET 10, I ran into difficulties with mismatched NuGet packages. I've asked online how to resolve this. and was told to write a WebAPI project and app OpenAPI to it. That is what this repo is about.
+
