@@ -5,3 +5,7 @@ I have begun taking a Pluralsight course on automated testing. I forked the inst
 ## URL to test after adding OpenAPI
 
 http://localhost:5235/openapi/v1.json
+
+## Will no longer continue with this repo
+
+The same Pluralsight instructor has redesigned his automated testing Pluralsight course for .NET 10. Since that is the version of .NET I wanted to use, I have decided to discontinue with trying to upgrade this and just use his other Pluralsight course. Therefore, I am going to archive this repo.
